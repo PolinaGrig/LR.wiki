@@ -10,6 +10,7 @@
 
 [[https://user-images.githubusercontent.com/47501340/54657165-254b3800-4aea-11e9-82cf-9ae67ea435fe.jpg]]
 
+==Название таблицы== 
 {|
 ! style="text-align:left;"| Предмет
 ! Количество
