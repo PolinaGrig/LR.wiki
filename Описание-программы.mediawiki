@@ -34,3 +34,6 @@
 |15.00
 |}
 
+==Блоки преформатированного текста==
+<nowiki>Start with a space in the first column,
+(before the <nowiki>).
